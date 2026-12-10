@@ -28,7 +28,7 @@ app (it's free):
 1. At developer.spotify.com/dashboard, create an app and tick both **Web API** and **Android**.
 2. Enter the redirect URI `app.turntable://spotify-callback`, the package `app.turntable` and
    this SHA-1: `97:68:8B:F3:A8:E5:6E:45:65:90:1E:54:DC:4A:B2:FD:3C:EF:A5:95`.
-3. In Turntable, open Settings > Music > Spotify, paste the app's Client ID and sign in.
+3. In Turntable, open Settings > Music > Add a source > Spotify, paste the app's Client ID and sign in.
 
 ## Checking the signature
 
